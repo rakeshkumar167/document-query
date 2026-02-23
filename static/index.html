@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>Document Analyzer</h1>
+            <span id="file-name" class="file-name"></span>
+        </header>
+
+        <div id="upload-area" class="upload-area">
+            <div class="dropzone" id="dropzone">
+                <div class="dropzone-content">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="17 8 12 3 7 8"/>
+                        <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                    <p>Drag & drop a file here, or click to browse</p>
+                    <span class="hint">Supports .txt, .md, .pdf</span>
+                </div>
+                <input type="file" id="file-input" accept=".txt,.md,.pdf" hidden>
+            </div>
+        </div>
+
+        <div id="chat-area" class="chat-area hidden">
+            <div id="messages" class="messages"></div>
+        </div>
+
+        <div id="input-bar" class="input-bar hidden">
+            <input type="text" id="question-input" placeholder="Ask a question about the document..." autocomplete="off">
+            <button id="send-btn" title="Send">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
